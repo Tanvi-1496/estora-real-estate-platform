@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /properties/new
+Disallow: /properties/*/edit
+
+Sitemap: https://estora.vercel.app/sitemap.xml

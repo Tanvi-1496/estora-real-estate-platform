@@ -1,0 +1,4 @@
+# AgentPlat packages this default favicon directly from source without LFS hydration.
+favicon.png -filter -diff -merge -text
+# Store bundled ESTORA WebP assets directly in Git for reliable GitHub previews and Vercel deploys.
+images/*.webp -filter -diff -merge -text

@@ -1,0 +1,10 @@
+{
+  "description": "Discover, compare, and manage Indian homes with property search, viewing bookings, personalized AI recommendations, and tools for buyers, renters, and property listers.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
