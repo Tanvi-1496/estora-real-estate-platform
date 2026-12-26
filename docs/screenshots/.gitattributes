@@ -1,0 +1,2 @@
+# Store README screenshots directly in Git so GitHub renders them natively without LFS.
+*.png -filter -diff -merge -text

@@ -131,7 +131,7 @@ export function Header() {
             </Link>
           )}
 
-          <Link to="/properties/new" className={`${ui.primary} hidden whitespace-nowrap sm:inline-flex`}>
+          <Link to="/properties/new" className={`${ui.primary} max-sm:hidden whitespace-nowrap`}>
             <Plus className="size-[17px]" strokeWidth={1.8} />
             List Your Property
           </Link>
